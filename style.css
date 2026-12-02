@@ -89,6 +89,23 @@ body::before {
   margin: 4px 0;
 }
 
+.top-badges {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Или center, если хочешь по центру */
+  gap: 8px;
+  margin-bottom: 12px; /* Отступ до хедера */
+}
+
+.top-badges img {
+  width: 88px;
+  height: 31px;
+  display: block;
+  image-rendering: pixelated;
+  border: 1px solid #4a0404;
+}
 
 .main {
   display: grid;
