@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const timeStr = `${String(hours).padStart(2, '0')}:${mins} MSK`;
 
     timeEl.textContent = `[${timeStr}]`;
-    if if (hours >= 23 || hours < 6) {
+    if (hours >= 23 || hours < 6) {
       text.textContent = 'status: SLEEPING';
       dot.className = 'status-dot sleep';
     } else if (hours >= 6 && hours < 18) {
